@@ -7,7 +7,8 @@ MVC Pattern stands for **Model-View-Controller Pattern**. This pattern is used t
   
 _Overview of the MVC pattern_
 
-<img src="./../docs/assets/img/mvc.jpg">
+![mvc](https://user-images.githubusercontent.com/25851637/91860613-8d58f400-ec74-11ea-9b17-c9998b4c7dff.jpg)
+
 
 ## View
 
