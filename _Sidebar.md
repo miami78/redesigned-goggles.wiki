@@ -7,10 +7,10 @@
 * [Testing](https://github.com/miami78/redesigned-goggles/wiki/Getting-started#testing "Testing")
 
 ### [User Guide](https://github.com/miami78/redesigned-goggles/wiki/User-Guide "User Guide")
-* [Creating a new to-do](https://github.com/miami78/redesigned-goggles/wiki/User-Guide#creating-a-new-to-do-item "Creating a new to-do")
-* [Mark a todo as complete / incomplete](https://github.com/miami78/redesigned-goggles/wiki/User-Guide#mark-todo-as-complete-or-incomplete "Mark a todo as complete / incomplete")
+* [Creating a new to-do](https://github.com/miami78/redesigned-goggles/wiki/User-Guide#creating-a-new-to-do "Creating a new to-do")
+* [Mark a todo as complete / incomplete](https://github.com/miami78/redesigned-goggles/wiki/User-Guide#mark-all-as-complete "Mark a todo as complete / incomplete")
 * [Editing a todo](https://github.com/miami78/redesigned-goggles/wiki/User-Guide#editing-a-todo "Editing a todo")
-* [Toggling the view](https://github.com/miami78/redesigned-goggles/wiki/User-Guide#toggle-view "Toggling the view")
+* [Toggling the view](https://github.com/miami78/redesigned-goggles/wiki/User-Guide#toggling-the-view "Toggling the view")
 * [Mark all as complete](https://github.com/miami78/redesigned-goggles/wiki/User-Guide#mark-all-as-complete "Mark all as complete")
 * [Deleting a todo](https://github.com/miami78/redesigned-goggles/wiki/User-Guide#deleting-a-todo "Deleting a todo")
 
