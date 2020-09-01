@@ -20,16 +20,5 @@
 * [view](https://github.com/miami78/redesigned-goggles/wiki/Technical-Documentation#viewjs "view")
 * [controller](https://github.com/miami78/redesigned-goggles/wiki/Technical-Documentation#controllerjs "controller")
 
-* [store](https://github.com/miami78/redesigned-goggles/wiki/Technical-Documentation#storejs "store")
-* [template](https://github.com/miami78/redesigned-goggles/wiki/Technical-Documentation#templatejs "template")
-
-### [Bug Fixes](https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/wiki/Bug-Fixes "Bug fixes")
-* [Bug 1](https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/wiki/Bug-Fixes#bug-1 "Bug 1")
-* [Bug 2](https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/wiki/Bug-Fixes#bug-2 "")
-
-### [Web Audit](https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/wiki/Web-Audit "Web audit")
-* [Intro](https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/wiki/Web-Audit#intro "Intro")
-* [The Competitor](https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/wiki/Web-Audit#the-competitor "The Competitor")
-* [Todo App - Original](https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/wiki/Web-Audit#overview "Todo App - Original")
-* [Todo App - Updated](https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/wiki/Web-Audit#todo-app-1 "Todo App - Updated")
-* [Summary](https://github.com/TamiMcInnis/OC-P8-EnhanceExistingProject/wiki/Web-Audit#summary "Summary")
+* [store](https://github.com/miami78/redesigned-goggles/wiki/Technical-Documentation#store "store")
+* [template](https://github.com/miami78/redesigned-goggles/wiki/Technical-Documentation#template "template")
