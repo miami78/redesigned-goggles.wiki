@@ -35,6 +35,21 @@ _Our todo app_
 * **First CPU Idle** measures how long it takes a page to become minimally interactive.
 * **The maximum potential First Input Delay** measures the time from when a user first interacts with your site, such as clicking a button, to the time when the browser is actually able to respond to that interaction.
 
+### Comparison (Speed)
+
+|   Aspect  	| Todos(ms) 	| Todolistme(ms) 	|
+|:---------:	|-----------	|----------------	|
+| Scripting 	| 223       	| 956            	|
+| Rendering 	| 5         	| 49             	|
+| Painting  	| 1         	| 24             	|
+| Total     	| 229       	| 1029           	|
+
+![Screenshot (361)](https://user-images.githubusercontent.com/25851637/92302899-be893b00-ef78-11ea-9423-79bdc67870b3.png)
+
+
+![Screenshot (360)](https://user-images.githubusercontent.com/25851637/92302908-c812a300-ef78-11ea-81bc-010f479df420.png)
+
+
 ## Optimizing performance
 
 When scaling our own application, to improve the performance we should:
