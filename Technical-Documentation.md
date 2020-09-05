@@ -21,6 +21,24 @@ A constructor that creates references to all areas of the HTML view, and attache
 
 ##### `View.render(viewCmd, parameter)`
 This function defines the viewCommands object, which contains methods to update the view as needed. These methods are what are passed in as viewCmd, which is then passed to viewCommands[viewCmd] as the index, as shown below. 
+
+#### Parameters
+**viewCmd** (string) is used as a key to access the different render functions e.g. "removeItem"
+
+**parameter** (any) provides data for the function e.g. an elementId(number) for the "removeItem" function
+
+#### Example
+`render("showEntries", {id: 54321, completed: true, title: "Shower"}); //parameter(object)
+render("removeItem", 54321); //parameter(number) - id of element to be removed
+render("updateElementCount", 5); //parameter(number) - number of active items
+render("clearCompletedButton", {completed: 3, visible: true}); //parameter(object)
+render("contentBlockVisibility", {visible: true}); //parameter(object)
+render("toggleAll", {checked: false}); //parameter(object)
+render("setFilter", "active"); //parameter(string) - "active", "completed" or ""
+render("clearNewTodo"); //parameter(undefined) - no parameter required
+render("elementComplete", {id: 54321, completed: true}); //parameter(object)
+render("editItem", {id: 54321, title: "wash-uq"}); //parameter(object)
+render("editItemDone", {id: 54321, title: "wash-up"}); //parameter(object)`
 	
 ##### `showEntries()`
 Runs every time the list view needs to change the to-do items showing. Updates the items in visible list.
