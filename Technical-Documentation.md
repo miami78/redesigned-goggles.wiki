@@ -16,6 +16,8 @@ The **view.js** component is what renders the view to the user and captures even
 
 ##### `View(template)`
 A constructor that creates references to all areas of the HTML view, and attaches the HTML from template.js for DOM rendering.
+#### Parameters
+**template** (any)
 
 ##### `View.render(viewCmd, parameter)`
 This function defines the viewCommands object, which contains methods to update the view as needed. These methods are what are passed in as viewCmd, which is then passed to viewCommands[viewCmd] as the index, as shown below. 
