@@ -37,7 +37,7 @@ _Our todo app_
   
 In `todolistme`, the first Contentful Paint does not occur until 1.5s into the load compared to 0.5s from our todo app. Also the Time to Interactivity does not occur until 4.1s compared to 0.8s. Users with short attention spans tend to leave such sites before its loaded fully.
 
-`todolistme` has a total of 94 requests over the network compared to 14 requests in our todo app.`todolistme` also has 3mb of downloaded resources compared to 43.6 from our to do app.
+`todolistme` has a total of 94 requests over the network compared to 14 requests in our todo app.`todolistme` also has 3mb of downloaded resources compared to 43.6kb from our to do app.
 
 ### Performance difference without Ads
 We notice an increase in performance by 24% when we block the ads.
