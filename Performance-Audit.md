@@ -28,12 +28,22 @@ Looking at the overall audit results for the competitor, we can see that their P
 _Our todo app_
 ![Screenshot (355)](https://user-images.githubusercontent.com/25851637/91868361-563b1080-ec7d-11ea-8a61-0ac6346e6c7c.png)
 
-* **First Contentful Paint** marks the time at which the first content gets painted – like text, images, canvas render etc
+* **First Contentful Paint** marks the time at which the first content gets painted – like text, images, canvas render etc.
 * **Speed Index** measures how quickly content is visually displayed during page load.
 * **Time to interactive** is the amount of time it takes for the page to become fully interactive.
 * **First Meaningful Paint** measures when the primary content of a page is visible.
 * **First CPU Idle** measures how long it takes a page to become minimally interactive.
 * **The maximum potential First Input Delay** measures the time from when a user first interacts with your site, such as clicking a button, to the time when the browser is actually able to respond to that interaction.
+  
+In `todolistme`, the first Contentful Paint does not occur until 1.5s into the load compared to 0.5s from our todo app. Also the Time to Interactivity does not occur until 4.1s compared to 0.8s. Users with short attention spans tend to leave such sites before its loaded fully.
+
+`todolistme` has a total of 94 requests over the network compared to 14 requests in our todo app.`todolistme` also has 3mb of downloaded resources compared to 43.6 from our to do app.
+
+### Performance difference without Ads
+We notice an increase in performance by 24% when we block the ads.
+
+![Screenshot (371)](https://user-images.githubusercontent.com/25851637/92455806-cd672c00-f1ca-11ea-84f3-ff07fada514e.png)
+
 
 ### Comparison (Speed)
 
